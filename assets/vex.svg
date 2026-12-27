@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Vex">
+  <!-- Two mirrored strokes of one shape. Left is cut into three (assembly, one instruction at a time), right is whole (Vex). -->
+  <rect width="32" height="32" rx="5" fill="#e8ede0"/>
+  <path fill="#62740a" d="M21 6h7.5L20 26.5h-7.5z"/>
+  <path fill="#3a1230" d="M3.5 6H11l2.5 6H6zM6.5 13.25H14l2.5 6H9zM9.5 20.5H17l2.5 6H12z"/>
+</svg>
